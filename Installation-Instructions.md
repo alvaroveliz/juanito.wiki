@@ -1,4 +1,4 @@
-### Installation instructions
+## Installation instructions
 
 First of all you need to have installed [npm](https://www.npmjs.com) in order to install `juanito`.
 
