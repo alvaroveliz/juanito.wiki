@@ -1,7 +1,7 @@
 For version `1.0.1`
 
 ## General Arguments
-### Help [-h | --help]
+#### Help [-h | --help]
 
 Show how to use `juanito`
 
@@ -24,50 +24,52 @@ Usage: juanito [options]
     -T, --title-tag                  Add title tag support
 ```
 
-### Version [-V | --version]
+#### Version [-V | --version]
 
 Show the installed version
 
-### Source [-s <directory> | --source <directory>] (required)
+#### Source (required) [-s <directory> | --source <directory>]
 
 Sets the source directory where the `index.html` file of your site is. 
+
 *This parameter is required*
 
-### Destination [-d <directory> | --destination <directory>] (required)
+#### Destination (required) [-d <directory> | --destination <directory>]
 
 Sets the source directory where the theme will be created, based on your source directory.
+
 *This parameter is required*
 
-### Ignore Configuration [-i | --ignore-configuration]
+#### Ignore Configuration [-i | --ignore-configuration]
 
 This argument is used to ignore the theme configuration. Using this parameter, `juanito` will not ask the theme information.
 
 ## Template Arguments
-### Post Thumbnails support [-T | --post-thumbnails]
+#### Post Thumbnails support [-T | --post-thumbnails]
 
 This argument enables the post thumbnail support for your theme, adding in the `functions.php` file the post thumbnail support.
 
-### Post Formats support [-F | --post-formats]
+#### Post Formats support [-F | --post-formats]
 
 This argument enables the post thumbnail support for your theme, adding in the `functions.php` file the post formats support.
 
-### Custom Background [-B | --custom-background]
+#### Custom Background [-B | --custom-background]
 
 This argument enables the custom background support for your theme, adding in the `functions.php` file the custom background support.
 
-### Custom Header [-H | --custom-header]
+#### Custom Header [-H | --custom-header]
 
 This argument enables the custom header support for your theme, adding in the `functions.php` file the custom header support.
 
-### Custom Header [-L | --auto-feed-links]
+#### Custom Header [-L | --auto-feed-links]
 
 This argument enables the auto feed links support for your theme, adding in the `functions.php` file the auto feed links support.
 
-### HTML5 [-5 | --html5]
+#### HTML5 [-5 | --html5]
 
 This argument enables the HTML5 support for your theme, adding in the `functions.php` file the HTML5 support.
 
-### HTML5 [-T | --title-tag]
+#### Title Tag [-T | --title-tag]
 
 This argument enables the title tag support for your theme, adding in the `functions.php` file the title tag support.
 
