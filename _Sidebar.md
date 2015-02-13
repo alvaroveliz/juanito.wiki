@@ -2,4 +2,5 @@
   - [[Installation Instructions]]
   - [[Command Line Arguments]]
   - [[Usage Example]]
+  - [[Data Tags]]
   - [[Roadmap]]
