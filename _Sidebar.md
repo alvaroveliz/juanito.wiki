@@ -2,5 +2,6 @@
   - [[Installation Instructions]]
   - [[Command Line Arguments]]
   - [[Usage Example]]
+    - [[Usage-Example#example-1-basic-structure|Example 1: Basic Structure]]
   - [[Data Tags]]
   - [[Roadmap]]
