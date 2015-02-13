@@ -1,6 +1,10 @@
 For version `1.0.1`
 
-### Usage
+## Parameters
+### Help [-h | --help]
+
+Show how to use `juanito`
+
 ```
 Usage: juanito [options]
 
@@ -15,8 +19,9 @@ Usage: juanito [options]
     -F, --post-formats               Add post formats support
     -B, --custom-background          Add custom background support
     -H, --custom-header              Add custom header support
-```
     -L, --auto-feed-links            Add automatic feed links support
     -5, --html5                      Add HTML5 support
     -T, --title-tag                  Add title tag support
+```
+
 
