@@ -73,7 +73,5 @@ This argument enables the HTML5 support for your theme, adding in the `functions
 
 This argument enables the title tag support for your theme, adding in the `functions.php` file the title tag support.
 
-## Usage example
-
 
 
