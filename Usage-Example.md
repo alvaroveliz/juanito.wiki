@@ -1,10 +1,11 @@
+## Requirements 
+  - A directory for our examples
+  - `juanito` installed
+  - Use standard HTML5 tags like `header`, `footer`, `aside`, `nav`, `article`
+
 ## Example 1: Basic Structure
 
-### Requirements 
-  - A `index.html` file inside a directory. (ex. site/index.html)
-  - `juanito` installed
-
-### Process
+Follow this steps:
 
   1. Open your terminal
   2. Create a directory
@@ -36,12 +37,32 @@
 </html>
   ```
     Consider to use tags like `header`, `section` and `footer`. Juanito use this tags in order to recognize and organize the template.
-  5. Save the file
-  6. In your terminal create the template based on your recently created `index.html` file
-  `juanito -s mysite -d mytheme` 
-  7. Input your theme configuration and test your theme on Wordpress
+  5. Save the file as `index.html`
+  6. In your terminal create the template based on your recently created `index.html` file using this command: `juanito -s mysite -d mytheme` 
+  7. Input your theme configuration and test your theme on WordPress
 
 ## Example 2: Creating a Menu
+
+Using our base structure we are going to create a menu inside the `header` tag following this steps:
+
+  1. Edit `index.html` file
+  2. Add inside `header` this code:
+```
+<nav id="menu">
+    <ul>
+        <li><a href="">Home</a></li>
+        <li><a href="">Page 1</a></li>
+        <li><a href="">Page 2</a></li>
+    </ul>
+</nav>
+```
+  3. Now, add the attribute `data-menu="main"` on the `nav` tag
+```
+<nav id="menu" data-menu="main">
+...
+</nav>
+```
+  4. Save the file and execute `juanito` again like this: `juanito -s mysite -d mytheme` 
 
 ## Example 3: Creating a Sidebar
 
