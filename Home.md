@@ -1,10 +1,10 @@
 # Welcome to the Juanito, the helper wiki!
 
-### Juanito will help you to create a WordPress Theme just using your html files
+### Juanito will help you create a WordPress theme just by using your HTML files
 
  * [[Installation Instructions]]
  * [[Command Line Arguments]]
  * [[Usage Examples]]
- * [[Data Tags]] 
+ * [[Data Tags]]
 
-If you want to know what's for the future, check out our [[Roadmap]]
+If you want to know what's in the future of this project, check out our [[Roadmap]]
