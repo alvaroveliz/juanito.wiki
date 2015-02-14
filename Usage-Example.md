@@ -123,14 +123,14 @@ Using the third example, we are going to create a sidebar inside the `section#co
     ```
 4. Now configure "the loop" adding `data-loop="last_articles"` and `data-loop-limit="4"` in the `article` element
 
-    ```
+    ```html
     <article data-loop="last_articles" data-loop-limit="4">
     ...
     </article>
     ```
 5. And now, we need to set the title, the date, the thumbnail, the excerpt and the permalink using:
 
-    ```
+    ```html
     <article data-loop="last_articles" data-loop-limit="4">
         <h4 data-loop-title="">Title</h4>
         <em data-loop-date="">Sat, 14 Feb 2014</em>
