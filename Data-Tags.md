@@ -2,15 +2,17 @@ For version `1.0.1`
 
 # Data Tags
 
-`juanito` uses the data-tags for element recognizing and uses the data for embed the right `php snippet`. This is the actual data-tag list:
+`juanito` uses data-tags for element recogniton and also data to embed the right `PHP snippet`.
+
+This is the actual data-tag list:
 
 ## data-menu
 Enable a **menu** called **name** in your theme.
 
-- Syntax : 
+- Syntax :
 
     `data-menu="<name>"`
-- Parameters : 
+- Parameters :
   - menu name
 - Usage :
 
@@ -20,22 +22,22 @@ Enable a **menu** called **name** in your theme.
 ## data-sidebar
 Enable a **sidebar** called **name** in your theme for your widgets
 
-- Syntax : 
+- Syntax :
 
     `data-sidebar="<name>"`
-- Parameters : 
+- Parameters :
   - sidebar name
 - Usage :
 
     `<aside data-sidebar="left_sidebar"></nav>`
 
 ## data-loop
-Define a element that will be used to display posts. "[The Loop](http://codex.wordpress.org/The_Loop)" is a concept created by WordPress that show post in the current page. Every loop needs a name because every loop is a different query inside WordPress.
+Defines an element that will be used to display posts. "[The Loop](http://codex.wordpress.org/The_Loop)" is a concept created by WordPress that shows posts in the current page. Every loop needs a name because every loop is a different query inside WordPress.
 
-- Syntax : 
+- Syntax :
 
     `data-loop="<name>"`
-- Parameters : 
+- Parameters :
   - loop name
 - Usage :
 
@@ -44,12 +46,12 @@ Define a element that will be used to display posts. "[The Loop](http://codex.wo
 ## data-loop-limit
 When the `data-loop` is used, you can limit the display using `data-loop-limit`
 
-- Syntax : 
+- Syntax :
 
     `data-loop-limit="<number>"`
-- Parameters : 
+- Parameters :
   - number as limit
-- Dependency : 
+- Dependency :
   - `data-loop`
 - Usage :
 
@@ -58,10 +60,10 @@ When the `data-loop` is used, you can limit the display using `data-loop-limit`
 ## data-loop-title
 When the `data-loop` is used, you can define a tag as the title of the post
 
-- Syntax : 
+- Syntax :
 
     `data-loop-title=""`
-- Dependency : 
+- Dependency :
   - `data-loop`
 - Usage :
 
@@ -71,10 +73,10 @@ When the `data-loop` is used, you can define a tag as the title of the post
 ## data-loop-content
 When the `data-loop` is used, you can define a tag as the content of the post
 
-- Syntax : 
+- Syntax :
 
     `data-loop-content=""`
-- Dependency : 
+- Dependency :
   - `data-loop`
 - Usage :
 
@@ -83,10 +85,10 @@ When the `data-loop` is used, you can define a tag as the content of the post
 ## data-loop-excerpt
 When the `data-loop` is used, you can define a tag as the excerpt of the post
 
-- Syntax : 
+- Syntax :
 
     `data-loop-excerpt=""`
-- Dependency : 
+- Dependency :
   - `data-loop`
 - Usage :
 
@@ -95,10 +97,10 @@ When the `data-loop` is used, you can define a tag as the excerpt of the post
 ## data-loop-date
 When the `data-loop` is used, you can define a tag as the date of the post
 
-- Syntax : 
+- Syntax :
 
     `data-loop-date=""`
-- Dependency : 
+- Dependency :
   - `data-loop`
 - Usage :
 
@@ -107,10 +109,10 @@ When the `data-loop` is used, you can define a tag as the date of the post
 ## data-loop-permalink
 When the `data-loop` is used, you can define a tag as the permalink of the post
 
-- Syntax : 
+- Syntax :
 
     `data-loop-permalink=""`
-- Dependency : 
+- Dependency :
   - `data-loop`
 - Usage :
 
@@ -119,10 +121,10 @@ When the `data-loop` is used, you can define a tag as the permalink of the post
 ## data-loop-thumbnail
 When the `data-loop` is used, you can define a tag as the thumbnail of the post
 
-- Syntax : 
+- Syntax :
 
     `data-loop-thumbnail=""`
-- Dependency : 
+- Dependency :
   - `data-loop`
 - Usage :
 
@@ -131,10 +133,10 @@ When the `data-loop` is used, you can define a tag as the thumbnail of the post
 ## data-loop-category
 When the `data-loop` is used, you can define a tag as the categories of the post
 
-- Syntax : 
+- Syntax :
 
     `data-loop-category=""`
-- Dependency : 
+- Dependency :
   - `data-loop`
 - Usage :
 
@@ -143,10 +145,10 @@ When the `data-loop` is used, you can define a tag as the categories of the post
 ## data-loop-tags
 When the `data-loop` is used, you can define a tag as the tags of the post
 
-- Syntax : 
+- Syntax :
 
     `data-loop-tags=""`
-- Dependency : 
+- Dependency :
   - `data-loop`
 - Usage :
 
