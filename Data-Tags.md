@@ -1,10 +1,10 @@
 For version `1.0.1`
 
-## Data Tags
+# Data Tags
 
 `juanito` uses the data-tags for element recognizing and uses the data for embed the right `php snippet`. This is the actual data-tag list:
 
-### data-menu
+## data-menu
 Enable a **menu** called **name** in your theme.
 
 - Syntax : 
@@ -17,7 +17,7 @@ Enable a **menu** called **name** in your theme.
     `<nav data-menu="main"></nav>`
 
 
-### data-sidebar
+## data-sidebar
 Enable a **sidebar** called **name** in your theme for your widgets
 
 - Syntax : 
@@ -29,7 +29,7 @@ Enable a **sidebar** called **name** in your theme for your widgets
 
     `<aside data-sidebar="left_sidebar"></nav>`
 
-### data-loop
+## data-loop
 Define a element that will be used to display posts. "[The Loop](http://codex.wordpress.org/The_Loop)" is a concept created by WordPress that show post in the current page. Every loop needs a name because every loop is a different query inside WordPress.
 
 - Syntax : 
@@ -41,7 +41,7 @@ Define a element that will be used to display posts. "[The Loop](http://codex.wo
 
     `<article data-loop="last_posts"></article>`
 
-### data-loop-limit
+## data-loop-limit
 When the `data-loop` is used, you can limit the display using `data-loop-limit`
 
 - Syntax : 
