@@ -4,7 +4,7 @@
 
  * [[Installation Instructions]]
  * [[Command Line Arguments]]
- * [[Usage Example]]
+ * [[Usage Examples]]
  * [[Data Tags]] 
 
 If you want to know what's for the future, check out our [[Roadmap]]
