@@ -1,15 +1,14 @@
-## Requirements 
+## Requirements
   - A directory for the examples
   - `juanito` installed
   - Use standard HTML5 tags like `header`, `footer`, `aside`, `nav`, `article`
 
 ## Example 1: Basic Structure
 
-Follow this steps:
+Follow these steps:
 
 1. Open your terminal
-2. Create a directory
-   `mkdir mysite`
+2. Create a directory: `mkdir mysite`
 3. Create a file called `index.html` inside `mysite`
 4. Create and edit a basic HTML5 structure like the example
 
@@ -21,30 +20,30 @@ Follow this steps:
         <title>Juanito Example</title>
     </head>
     <body>
-        
+
         <header>
             This is the header
         </header>
-    
+
         <section id="content">
             This is the content
         </section>
-    
+
         <footer>
             This is the footer
         </footer>
-        
+
     </body>
     </html>
     ```
-  Consider to use tags like `header`, `section` and `footer`. Juanito use this tags in order to recognize and organize the template.
+  Consider to use tags like `header`, `section` and `footer`. Juanito use these tags in order to recognize and organize the template.
 5. Save the file as `index.html`
-6. In your terminal create the template based on your recently created `index.html` file using this command: `juanito -s mysite -d mytheme` 
+6. In your terminal create the template based on your recently created `index.html` file using this command: `juanito -s mysite -d mytheme`
 7. Input your theme configuration and test your theme on WordPress
 
 ## Example 2: Creating a Menu
 
-Using the basic structure example we are going to create a menu inside the `header` tag following this steps:
+Using the basic structure example we are going to create a menu inside the `header` tag following these steps:
 
 1. Edit `index.html` file
 2. Add inside `header` this code:
@@ -65,13 +64,13 @@ Using the basic structure example we are going to create a menu inside the `head
     ...
     </nav>
     ```
-4. Save the file and execute `juanito` again like this: `juanito -s mysite -d mytheme -i`. This process will be executed ignoring the configuration
+4. Save the file and execute `juanito` again like this: `juanito -s mysite -d mytheme -i`. This process will be executed ignoring the configuration.
 
 ## Example 3: Creating a Sidebar
 
-Using the second example, we are going to create a sidebar inside the `section#content` following this steps:
+Using the second example, we are going to create a sidebar inside the `section#content` following these steps:
 
-1. Edit `index.html` file
+1. Edit the `index.html` file.
 2. Add inside `section#content` this code:
 
     ```html
@@ -87,13 +86,13 @@ Using the second example, we are going to create a sidebar inside the `section#c
     ...
     </aside>
     ```
-4. Save the file and execute `juanito` again like this: `juanito -s mysite -d mytheme -i`. This process will be executed ignoring the configuration
+4. Save the file and execute `juanito` again like this: `juanito -s mysite -d mytheme -i`. This process will be executed ignoring the configuration.
 
 ## Example 4: The loop
 
-Using the third example, we are going to create a sidebar inside the `section#content` following this steps:
+Using the third example, we are going to create a sidebar inside the `section#content` following these steps:
 
-1. Edit `index.html` file
+1. Edit the `index.html` file.
 2. Add inside `section#content` this code:
 
     ```html
@@ -121,7 +120,7 @@ Using the third example, we are going to create a sidebar inside the `section#co
         </article>
     </div>
     ```
-4. Now configure "the loop" adding `data-loop="last_articles"` and `data-loop-limit="4"` in the `article` element
+4. Now configure "the loop" adding `data-loop="last_articles"` and `data-loop-limit="4"` in the `article` element.
 
     ```html
     <article data-loop="last_articles" data-loop-limit="4">
@@ -141,18 +140,18 @@ Using the third example, we are going to create a sidebar inside the `section#co
         <a href="" data-loop-permalink="">Read More</a>
     </article>
     ```
-    For each element, every attribute have the `data-loop` prefix
-6. Save the file and execute `juanito` again like this: `juanito -s mysite -d mytheme -i`. This process will be executed ignoring the configuration
+    For each element, every attribute must have the `data-loop` prefix.
+6. Save the file and execute `juanito` again like this: `juanito -s mysite -d mytheme -i`. This process will be executed ignoring the configuration.
 
 ## Example 5: Pages, Archive and Single files
 
-About these elements, the only thing that you have to do is create the file with this names:
+About these elements, the only thing that you have to do is create the files with these names:
 
-  * Use `page.html` or `page-<name>.html` in order to create page templates
-  * Use `archive.html` in order to create the archive template
-  * Use `single.html` for single post template
+  * Use `page.html` or `page-<name>.html` in order to create page templates.
+  * Use `archive.html` in order to create the archive template.
+  * Use `single.html` to create the single post template.
 
-In all this files you can use "the loop" data tags, explained on the 5th example
+In all these files you can use "the loop" data tags, explained on the 5th example
 
 ## Full Example
 
@@ -202,8 +201,8 @@ Consider this structure :
 </html>
 ```
 
-Save the file and execute `juanito` again like this: 
+Save the file and execute `juanito` again like this:
 
-`juanito -s mysite -d mytheme`. 
+`juanito -s mysite -d mytheme`.
 
-This process will be executed asking you for the theme configuration
+This process will be executed asking you for the theme configuration.
